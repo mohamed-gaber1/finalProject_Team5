@@ -10,10 +10,8 @@ const {
 const authMiddleware = require("../middlewares/auth.middleware");
 const authorize = require("../middlewares/role.middleware");
 
-// Public
 router.post("/", createContactMessage);
 
-// Admin only
 router.get("/", authMiddleware, authorize("Admin"), getContactMessages);
 
 module.exports = router;
