@@ -14,7 +14,6 @@ const {
 const authMiddleware = require("../middlewares/auth.middleware");
 const authorize = require("../middlewares/role.middleware");
 
-// Buyer
 router.post("/", authMiddleware, createOrder);
 
 router.get("/my-orders", authMiddleware, getMyOrders);
@@ -24,7 +23,6 @@ router.get("/:id", authMiddleware, getOrderById);
 router.patch("/:id/cancel", authMiddleware, cancelOrder);
 
 
-// Admin
 router.get(
     "/",
     authMiddleware,
