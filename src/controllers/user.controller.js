@@ -29,7 +29,6 @@ const getProfile = async (req, res) => {
 };
 
 
-// Update Profile
 const updateProfile = async (req, res) => {
   try {
     const { name, email } = req.body;
