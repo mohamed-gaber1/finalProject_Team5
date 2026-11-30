@@ -219,12 +219,10 @@ const getAllOrders = async (req, res) => {
             filter.status = status;
         }
 
-        // Search by Order ID
         if (search && search.match(/^[0-9a-fA-F]{24}$/)) {
             filter._id = search;
         }
 
-        // Search by Buyer Name
         if (search && !search.match(/^[0-9a-fA-F]{24}$/)) {
             const User = require("../models/user.model");
 
